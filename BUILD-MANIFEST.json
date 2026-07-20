@@ -1,0 +1,40 @@
+{
+  "app": "TCG 1 Billion Monitor",
+  "version": "1.10.0",
+  "packageType": "full-railway-live-dom-watcher",
+  "flatRepository": true,
+  "npmInstallDuringBuild": false,
+  "counterUrl": "https://tcgmachines.com/product",
+  "counterLabel": "Cards PhyzBatched",
+  "defaultCountdownRemaining": [
+    10000000,
+    5000000,
+    2000000,
+    500000,
+    100000,
+    50000,
+    10000,
+    5000
+  ],
+  "finalTarget": 1000000000,
+  "persistentVolumeMount": "/data",
+  "healthcheckPath": "/healthz",
+  "productionDependenciesSha256": "1ccc99a07929ac7a493023d9e0701431269783a3c03c40c1c2c863af39279229",
+  "validation": {
+    "javascriptSyntaxChecksPassed": 23,
+    "automatedTestsPassed": 46,
+    "automatedTestsFailed": 0,
+    "browserTestsSkipped": 4,
+    "railwaySmokeTest": "PASS",
+    "cleanExtractionSmokeTest": "PASS"
+  },
+  "scraper": {
+    "mode": "cached-live-dom-watcher",
+    "instantMutationObserver": true,
+    "fallbackPollMs": 250,
+    "passiveRefreshSeconds": 60,
+    "fallbackFullPageScan": true,
+    "networkPayloadListener": true,
+    "diagnosticsPanel": true
+  }
+}

@@ -1,0 +1,19 @@
+TCG 1 BILLION MONITOR v1.10.0 — LIVE DOM WATCHER
+
+FULL REPOSITORY REPLACEMENT
+
+1. Extract this ZIP.
+2. Replace the visible files in the existing GitHub repository.
+3. Upload all extracted files directly to the repository root.
+4. Commit.
+5. Keep the same Railway service and /data volume.
+6. Leave custom Build Command and Start Command blank.
+7. Wait for Active.
+8. Open /healthz and confirm version 1.10.0.
+9. Log in with #1Billion.
+10. Confirm the Live Status panel says:
+    Live DOM watcher
+    Live — instant DOM changes
+    Browser online · Page online
+
+This package does not run npm install or npm ci on Railway.
